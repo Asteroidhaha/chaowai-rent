@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>朝外附近租房候选清单 2026-08-15</title>
+<style>
+  :root {
+    --ink: #1a1f2b; --muted: #6b7280; --line: #e5e7eb;
+    --accent: #b45309; --accent-bg: #fef3e2;
+    --ok: #166534; --ok-bg: #eaf7ee; --warn: #92400e; --warn-bg: #fdf6e3;
+    --card: #ffffff; --bg: #f6f7f9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+         background: var(--bg); color: var(--ink); line-height: 1.6; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 80px; }
+  header h1 { font-size: 22px; letter-spacing: .5px; }
+  header .sub { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .constraints { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+  .pill { background: #fff; border: 1px solid var(--line); border-radius: 999px;
+          padding: 4px 12px; font-size: 12.5px; color: #374151; }
+  .pill b { color: var(--accent); }
+  .toolbar { position: sticky; top: 0; z-index: 10; background: rgba(246,247,249,.94);
+             backdrop-filter: blur(6px); padding: 12px 0; margin-top: 16px;
+             display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+             border-bottom: 1px solid var(--line); }
+  .toolbar .grp { display: flex; gap: 6px; align-items: center; }
+  .toolbar .lbl { font-size: 12px; color: var(--muted); }
+  .fbtn { border: 1px solid var(--line); background: #fff; border-radius: 8px;
+          padding: 5px 12px; font-size: 13px; cursor: pointer; color: #374151; }
+  .fbtn.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .count { margin-left: auto; font-size: 12.5px; color: var(--muted); }
+  .tier { margin-top: 28px; }
+  .tier-h { font-size: 15px; font-weight: 700; display: flex; align-items: baseline; gap: 10px; }
+  .tier-h small { font-weight: 400; color: var(--muted); font-size: 12.5px; }
+  .community { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+               margin-top: 12px; overflow: hidden; }
+  .c-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px;
+            padding: 12px 16px; border-bottom: 1px solid var(--line); background: #fbfbfc; }
+  .c-name { font-size: 15.5px; font-weight: 700; }
+  .badge { font-size: 12px; border-radius: 6px; padding: 1px 8px; white-space: nowrap; }
+  .b-ok { background: var(--ok-bg); color: var(--ok); }
+  .b-warn { background: var(--warn-bg); color: var(--warn); }
+  .b-src { background: #eef2ff; color: #3730a3; }
+  .c-note { font-size: 12.5px; color: var(--muted); flex: 1 1 100%; }
+  .c-link { font-size: 12.5px; color: var(--accent); text-decoration: none; white-space: nowrap; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 10px 16px; border-top: 1px solid #f0f1f3; font-size: 13.5px; vertical-align: middle; }
+  tr:first-child td { border-top: none; }
+  .price { font-size: 17px; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .price small { font-size: 11px; font-weight: 400; color: var(--muted); }
+  .layout { font-weight: 600; white-space: nowrap; }
+  .meta { color: var(--muted); font-size: 12.5px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+  .tag { font-size: 11px; background: #f3f4f6; color: #4b5563; border-radius: 4px; padding: 1px 6px; white-space: nowrap; }
+  .tag.hot { background: var(--accent-bg); color: var(--accent); }
+  .go { font-size: 12.5px; color: #fff; background: var(--ink); border-radius: 7px;
+        padding: 4px 10px; text-decoration: none; white-space: nowrap; }
+  .go.fang { background: #fff; color: var(--ink); border: 1px solid var(--ink); }
+  .empty { padding: 14px 16px; font-size: 13px; color: var(--muted); }
+  .notes { margin-top: 36px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+  .notes h2 { font-size: 15px; margin-bottom: 8px; }
+  .notes li { font-size: 13px; color: #374151; margin-left: 18px; margin-top: 4px; }
+  .hidden { display: none !important; }
+  @media (max-width: 720px) {
+    td { padding: 8px 10px; }
+    .tags { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>朝外附近租房候选清单</h1>
+    <p class="sub" style="margin-top:10px"><a href="./shortlist.html">两居短名单 →</a></p>
+    <div class="sub">采集时间 2026-08-15 · 来源：贝壳/链家（小区页直采）+ 房天下 · 挂牌价均有议价空间</div>
+    <div class="constraints">
+      <span class="pill">预算 <b>9000-13000</b> 元/月</span>
+      <span class="pill">步行门到门 <b>≤15 分钟</b>（实地掐表为准）</span>
+      <span class="pill">范围 <b>二环—三环 × 工体—东大桥</b></span>
+      <span class="pill">必须有客厅</span>
+      <span class="pill">租期 1 年 + 续租条款</span>
+      <span class="pill">无厅户型已剔除</span>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="grp"><span class="lbl">户型</span>
+      <button class="fbtn on" data-f="all">全部</button>
+      <button class="fbtn" data-f="3">三居</button>
+      <button class="fbtn" data-f="2">两居</button>
+    </div>
+    <div class="grp"><span class="lbl">安静</span>
+      <button class="fbtn" id="quietBtn">仅看 ✅ 不临主干道</button>
+    </div>
+    <div class="grp"><span class="lbl">排序</span>
+      <button class="fbtn" id="sortBtn">按价格 ↑</button>
+    </div>
+    <span class="count" id="count"></span>
+  </div>
+
+  <div id="app"></div>
+
+  <div class="tier">
+    <div class="tier-h">直租渠道 · 小红书线索（2026-08-15 核查）<small>该片区直租以一居为主、中介伪装多，均需自行核实</small></div>
+    <div class="community">
+      <div class="c-head"><span class="c-name">胖大海 · 朝阳门房东直租</span><span class="badge b-ok">4 天前</span><a class="c-link" href="https://www.xiaohongshu.com/explore/6a7ac7460000000022015b72" target="_blank" rel="noopener">小红书 ↗</a>
+        <span class="c-note">自盯装修、小区安静、近朝阳门地铁；户型价格未公开（评论区多人问价未答）。真房东特征明显 → 建议私信问户型 / 价格 / 小区名。</span></div>
+    </div>
+    <div class="community">
+      <div class="c-head"><span class="c-name">三丰里两室一厅 6500 · 全屋小米智能</span><span class="badge b-warn">疑似二房东/包租</span><a class="c-link" href="https://www.xiaohongshu.com/explore/6a446bfe0000000016024557" target="_blank" rel="noopener">小红书 ↗</a>
+        <span class="c-note">发布者"北京珠海包租公"，07-01 发布。价格户型都合适，但签约前必须核实合同主体与房产证，确认是否二房东转租。</span></div>
+    </div>
+    <div class="community">
+      <div class="c-head"><span class="c-name">渠道提示</span></div>
+      <div class="empty">小红书搜"朝阳门"会命中西安朝阳门，先确认城市。豆瓣网页版被反爬拦截，建议用豆瓣 App 进"北京租房"类小组，组内搜：朝阳门 / 朝外 / 东大桥 / 吉祥里 / 吉庆里 / 三丰里。防骗底线：不见房不转账；核实房东身份证 + 房产证与合同主体一致；租金付至房东本人账户。</div>
+    </div>
+  </div>
+
+  <div class="notes">
+    <h2>看房提醒</h2>
+    <ul>
+      <li>步行时间一律实地掐表：从小区门口步行/骑行到朝外北街目标点，别信地图直线距离。</li>
+      <li>⚠️ 部分临路小区（三丰里南排、雅宝里西缘、东大桥路沿街）：白天上门听一次噪音，选内部/背街楼。</li>
+      <li>房天下"业主直租"低价条目有钓鱼嫌疑，现场核实产权前不要转任何钱；贝壳自营/自如支持押一付一，资金占用低。</li>
+      <li>签约要点：1 年租期、续租优先权 + 涨幅上限写入合同、办租赁备案（用于个税/公积金）。</li>
+      <li>检查暖气、漏水、电路；家具家电清单入合同。</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+const DATA = [
+  { tier: "第一梯队 · ✅ 不临主干道", desc: "矩形范围内、安静、有厅、精装、预算内，优先约看", communities: [
+    { name: "芳草苑公寓", quiet: 1, badge: ["✅ 安静","中档小区"], note: "芳草地西街内侧", c: "c1111027374183", items: [
+      { p: 7500, l: "3室1厅", a: "83.7㎡ 东西", tags: ["自营","精装","押一付一","近地铁"], hot: "性价比最高三居", id: "BJ2032834462584143872" },
+      { p: 12800, l: "3室1厅", a: "125.3㎡ 南北", tags: ["链家","官方核验","精装"], id: "BJ2183604894668161024" },
+      { p: 10500, l: "2室1厅", a: "68.1㎡ 东西", tags: ["链家","官方核验","精装"], id: "BJ2174103255246700544" },
+      { p: 6300, l: "2室1厅", a: "64㎡ 东西", tags: ["链家","近地铁"], id: "BJ2168596163035398144" } ] },
+    { name: "吉祥里西区", quiet: 1, badge: ["✅ 安静"], note: "朝阳门北小街以东内部街区", c: "c1120061667531009", items: [
+      { p: 9700, l: "3室1厅", a: "83㎡ 西南北", tags: ["自营","精装","可月租"], id: "BJ1934566407014449152" },
+      { p: 13000, l: "3室2厅2卫", a: "120㎡ 南", tags: ["链家","精装","双卫"], hot: "预算顶格·空间大", id: "BJ2186054221890060288" },
+      { p: 7850, l: "2室1厅", a: "65.7㎡ 东南", tags: ["自营","精装","首次出租"], id: "BJ2196274424955535360" },
+      { p: 9500, l: "2室1厅", a: "70.8㎡ 西南", tags: ["链家","官方核验","新上"], id: "BJ2198743537665703936" },
+      { p: 9600, l: "2室1厅", a: "65㎡ 西南", tags: ["链家","精装","近地铁"], id: "BJ2190103365931761664" } ] },
+    { name: "吉祥里东区", quiet: 1, badge: ["✅ 安静"], note: "全部两居，押一付一多", c: "c1120061667531008", items: [
+      { p: 6560, l: "2室1厅", a: "49.6㎡ 北", tags: ["自营","精装","押一付一"], id: "BJ2169406624752467968" },
+      { p: 6890, l: "2室1厅", a: "57.9㎡ 东", tags: ["自如","精装","押一付一"], id: "BJ2043354604065783808" },
+      { p: 7200, l: "2室1厅", a: "63.2㎡ 东", tags: ["自营","精装"], id: "BJ1781669909328035840" },
+      { p: 7200, l: "2室1厅", a: "49.4㎡ 南", tags: ["自营","精装"], id: "BJ1926618352965386240" },
+      { p: 7290, l: "2室1厅", a: "49.4㎡ 东", tags: ["自如","精装","近地铁"], id: "BJ1832809919254888448" },
+      { p: 7300, l: "2室1厅", a: "49.6㎡ 东南", tags: ["链家","业主自荐","新上"], id: "BJ2197580446571692032" },
+      { p: 7600, l: "2室1厅", a: "49.4㎡ 南北", tags: ["链家","官方核验","精装"], id: "BJ2174856803152560128" },
+      { p: 7690, l: "2室1厅", a: "58.7㎡ 东", tags: ["自如","精装","可月租"], id: "BJ1825555153931993088" } ] },
+    { name: "芳草地西街", quiet: 1, badge: ["✅ 基本安静"], note: "小区沿小街，东端近东大桥路", c: "c1111027374146", items: [
+      { p: 6000, l: "3室1厅", a: "63.1㎡ 东西北", tags: ["自营","首次出租","押一付一"], hot: "最低三居", id: "BJ2192900199234404352" },
+      { p: 9500, l: "3室1厅", a: "69.1㎡ 东西", tags: ["链家","官方核验","精装"], id: "BJ2175825437266018304" },
+      { p: 5460, l: "2室1厅", a: "49.3㎡ 东南西", tags: ["自营","精装","押一付一"], id: "BJ1981726635136647168" },
+      { p: 6200, l: "2室1厅", a: "52.6㎡ 东", tags: ["链家","官方核验","精装"], id: "BJ2176739085702397952" },
+      { p: 6500, l: "2室1厅", a: "52.6㎡ 西", tags: ["自营","精装","押一付一"], id: "BJ1654756289969913856" },
+      { p: 7100, l: "2室1厅", a: "45.6㎡ 南北", tags: ["链家","精装","近地铁"], id: "BJ2185992301350748160" },
+      { p: 7200, l: "2室1厅", a: "49.3㎡ 东", tags: ["链家","精装","近地铁"], id: "BJ2182397837369671680" },
+      { p: 7800, l: "2室1厅", a: "56㎡ 东西", tags: ["自营","精装","首次出租"], id: "BJ2192957533713334272" },
+      { p: 8000, l: "2室1厅", a: "58㎡ 南", tags: ["链家","精装","近地铁"], id: "BJ2173364405754920960" },
+      { p: 8500, l: "2室1厅", a: "58㎡ 南北", tags: ["链家","精装","近地铁"], id: "BJ2190001175800053760" } ] },
+    { name: "天福园", quiet: 1, badge: ["✅ 安静"], note: "朝外大街南侧内部；当前无三居在租", c: "c1111027379809", items: [
+      { p: 8300, l: "2室1厅", a: "56.7㎡ 南北", tags: ["链家","官方核验","精装"], id: "BJ2175481443604496384" },
+      { p: 7900, l: "2室1厅", a: "52㎡ 南", tags: ["自营","近地铁","押一付一"], id: "BJ1927661183817482240" } ] },
+    { name: "吉庆里东区", quiet: 1, badge: ["✅ 安静"], note: "预算内仅此 1 套；其余为一居/合租（不符合）", c: "c1120061667531173", items: [
+      { p: 10990, l: "2室1厅", a: "94.9㎡ 西", tags: ["自如","精装","押一付一"], hot: "大面积两居", id: "BJ2192479351298064384" } ] },
+    { name: "吉庆里西区", quiet: 1, badge: ["✅ 安静","全部超预算"], note: "当前仅 3 套且均超预算，让中介盯新上跌破 13500 的房源", c: "c1120061692703318", items: [
+      { p: 15000, l: "2室2厅", a: "98.4㎡ 东西", tags: ["链家","官方核验","精装","超预算"], id: "BJ2130643321402425344" },
+      { p: 17000, l: "3室1厅", a: "128.7㎡ 东西", tags: ["链家","精装","双卫","超预算"], id: "BJ2181728851267158016" },
+      { p: 21000, l: "4室2厅", a: "165㎡ 东南", tags: ["链家","官方核验","精装","超预算"], id: "BJ2185704265903767552" } ] }
+  ]},
+  { tier: "第二梯队 · ⚠️ 部分临路（选内部/背街楼）", desc: "位置好、供给大，看房时白天现场听噪音", communities: [
+    { name: "三丰里小区", quiet: 0, badge: ["⚠️ 南排临朝外大街"], note: "供给最大；选小区中部/北部楼", c: "c1111027379215", items: [
+      { p: 8500, l: "3室1厅", a: "64.8㎡ 东南", tags: ["自营","精装","押一付一"], id: "BJ2065027691836342272" },
+      { p: 8000, l: "3室1厅", a: "80㎡ 南北", tags: ["房天下","精装","全家具"], fang: "https://zu.fang.com/bj/chuzu/3_510698676_1.htm" },
+      { p: 5800, l: "2室1厅", a: "57.3㎡ 南北", tags: ["自营","精装","押一付一"], id: "BJ1711018280111570944" },
+      { p: 6300, l: "2室1厅", a: "45㎡ 南北", tags: ["链家","官方核验","精装"], id: "BJ2180156703612338176" },
+      { p: 6600, l: "2室1厅", a: "58.7㎡ 东西", tags: ["链家","精装","近地铁"], id: "BJ2145028297963077632" },
+      { p: 6800, l: "2室1厅", a: "56.7㎡ 南", tags: ["链家","精装"], id: "BJ2192572829881335808" },
+      { p: 7200, l: "2室1厅", a: "70.4㎡ 西", tags: ["自营","精装","首次出租"], id: "BJ2182807919630745600" },
+      { p: 7300, l: "2室1厅", a: "58.9㎡ 南北", tags: ["链家","官方核验","精装"], id: "BJ2153457603538059264" },
+      { p: 8000, l: "2室1厅", a: "50㎡ 南", tags: ["链家","官方核验","精装"], id: "BJ2164381869913669632" },
+      { p: 9300, l: "2室1厅", a: "77㎡ 南", tags: ["链家","官方核验","精装"], id: "BJ2186072866070462464" } ] },
+    { name: "雅宝里社区", quiet: 0, badge: ["⚠️ 西缘临朝阳门南大街"], note: "日坛公园北；选东侧内部楼", c: "c1111027381524", items: [
+      { p: 8500, l: "3室1厅", a: "71.2㎡ 东西", tags: ["链家","业主自荐","新上","精装"], id: "BJ2195889734494978048" },
+      { p: 6000, l: "2室1厅", a: "58㎡ 南北", tags: ["链家","官方核验"], id: "BJ2147612733435019264" },
+      { p: 6880, l: "2室1厅", a: "58㎡ 南北", tags: ["自营","首次出租","押一付一"], id: "BJ2184611963403763712" },
+      { p: 7000, l: "2室1厅", a: "57.7㎡ 南北", tags: ["链家","精装"], id: "BJ2185067238678069248" },
+      { p: 8500, l: "2室1厅", a: "57.5㎡ 南北", tags: ["自营","精装","首次出租"], id: "BJ2193390978851667968" } ] },
+    { name: "东大桥路", quiet: 0, badge: ["⚠️ 沿次干道"], note: "在租 18 套供给最大；选背街楼/高层", c: "c1111027376820", items: [
+      { p: 8200, l: "3室1厅", a: "71.5㎡ 东西", tags: ["自营","精装","首次出租"], id: "BJ2182808844193759232" },
+      { p: 9000, l: "3室1厅", a: "67.7㎡ 南北", tags: ["链家","官方核验","精装"], id: "BJ2179475019690672128" },
+      { p: 9500, l: "3室1厅", a: "72.8㎡ 南北", tags: ["链家","精装","近地铁"], id: "BJ2190048254350065664" },
+      { p: 11000, l: "3室1厅", a: "69.2㎡ 东西北", tags: ["链家","官方核验","精装"], id: "BJ2138591678716444672" },
+      { p: 6200, l: "2室1厅", a: "50㎡ 东西", tags: ["链家","官方核验","精装"], id: "BJ2167195030366715904" },
+      { p: 6800, l: "2室1厅", a: "48.6㎡ 南北", tags: ["链家","官方核验","精装"], id: "BJ2158103654068912128" },
+      { p: 7000, l: "2室1厅", a: "66.8㎡ 东", tags: ["链家","官方核验","精装"], id: "BJ2078451641765330944" },
+      { p: 7500, l: "2室1厅", a: "58.7㎡ 南", tags: ["自营","精装","可月租"], id: "BJ1926201835706646528" },
+      { p: 7900, l: "2室1厅", a: "69.4㎡ 东南北", tags: ["链家","官方核验","精装"], id: "BJ2192639181040123904" } ] }
+  ]},
+  { tier: "备选 · 骑行圈南缘 / 品质公寓", desc: "矩形南缘外或溢价选项，作为对照", communities: [
+    { name: "核桃园北里", quiet: 1, badge: ["东大桥商圈"], note: "近呼家楼站", items: [
+      { p: 9000, l: "3室1厅", a: "72㎡ 南北", tags: ["链家","精装"], id: "BJ2172670182571376640" },
+      { p: 9500, l: "3室1厅", a: "77㎡ 西南北", tags: ["链家","精装","近地铁"], id: "BJ2194728797511614464" },
+      { p: 9999, l: "3室1厅", a: "99㎡ 西南北", tags: ["房天下","带大客厅"], hot: "契合阅读大厅", fang: "https://zu.fang.com/bj/chuzu/3_487009046_1.htm" },
+      { p: 6090, l: "2室1厅", a: "60.6㎡ 南", tags: ["自如","精装","押一付一"], id: "BJ1794675367605174272" } ] },
+    { name: "向军北里", quiet: 1, badge: ["东大桥商圈"], note: "呼家楼站约 178 米", items: [
+      { p: 8925, l: "3室1厅", a: "66.2㎡ 东南北", tags: ["自营","精装","新上"], id: "BJ2075206596698308608" },
+      { p: 9000, l: "3室1厅", a: "69.6㎡ 南北", tags: ["链家","精装","近地铁"], id: "BJ2176929152978911232" },
+      { p: 9790, l: "3室1厅", a: "83.7㎡ 东", tags: ["自如","精装","押一付一"], id: "BJ1881051452659466240" },
+      { p: 5900, l: "2室1厅", a: "56.9㎡ 南北", tags: ["自营","精装","新上"], id: "BJ2128173937606000640" } ] },
+    { name: "农丰里", quiet: 0, badge: ["东大桥商圈"], note: "东大桥站约 219 米", items: [
+      { p: 10000, l: "3室1厅", a: "78.8㎡ 南北", tags: ["链家","官方核验","精装"], id: "BJ2165004849450582016" },
+      { p: 9280, l: "3室1厅", a: "80㎡ 南北", tags: ["房天下","精装修"], fang: "https://zu.fang.com/bj/chuzu/3_511395220_1.htm" },
+      { p: 6599, l: "3室1厅", a: "70㎡ 南北", tags: ["房天下"], fang: "https://zu.fang.com/bj/chuzu/3_486372408_1.htm" } ] },
+    { name: "东大桥斜街 / 工体东路", quiet: 0, badge: ["东大桥商圈"], note: "", items: [
+      { p: 8500, l: "3室1厅", a: "78.7㎡ 南西", tags: ["自营","精装","押一付一"], id: "BJ1780620165336006656" },
+      { p: 8900, l: "3室1厅", a: "70㎡ 东南南", tags: ["链家","精装","近地铁"], id: "BJ2184172732571189248" } ] },
+    { name: "品质公寓（对照）", quiet: 1, badge: ["溢价明显"], note: "装修物业最好，均为两居", items: [
+      { p: 8800, l: "2室1厅", a: "90㎡ 北", tags: ["房天下","昆泰国际公寓"], fang: "https://zu.fang.com/bj/chuzu/3_487016603_1.htm" },
+      { p: 10500, l: "2室1厅", a: "80㎡ 东", tags: ["房天下","日坛国际公寓","精装"], fang: "https://zu.fang.com/bj/chuzu/3_487016714_1.htm" },
+      { p: 10800, l: "2室2厅", a: "129㎡ 南北", tags: ["房天下","朝外MEN"], fang: "https://zu.fang.com/bj/chuzu/3_510794935_1.htm" },
+      { p: 13500, l: "2室1厅", a: "118㎡ 南北", tags: ["房天下","怡景园"], fang: "https://zu.fang.com/bj/chuzu/3_510807906_1.htm" } ] }
+  ]}
+];
+
+let fType = "all", fQuiet = false, fSort = false;
+
+function render() {
+  const app = document.getElementById("app");
+  let html = "", shown = 0;
+  for (const tier of DATA) {
+    let tierHtml = "";
+    for (const c of tier.communities) {
+      if (fQuiet && !c.quiet) continue;
+      let items = c.items.filter(it => fType === "all" || it.l.startsWith(fType + "室"));
+      if (fSort) items = [...items].sort((a, b) => a.p - b.p);
+      if (!items.length) continue;
+      shown += items.length;
+      const rows = items.map(it => {
+        const tags = (it.tags || []).map(t => `<span class="tag">${t}</span>`).join("");
+        const hot = it.hot ? `<span class="tag hot">${it.hot}</span>` : "";
+        const link = it.fang
+          ? `<a class="go fang" href="${it.fang}" target="_blank" rel="noopener">房天下 ↗</a>`
+          : `<a class="go" href="https://bj.zu.ke.com/zufang/${it.id}.html" target="_blank" rel="noopener">贝壳看房 ↗</a>`;
+        return `<tr>
+          <td class="price">${it.p}<small> 元/月</small></td>
+          <td><span class="layout">${it.l}</span><div class="meta">${it.a}</div></td>
+          <td><div class="tags">${tags}${hot}</div></td>
+          <td style="text-align:right">${link}</td>
+        </tr>`;
+      }).join("");
+      const badges = c.badge.map(b => `<span class="badge ${b.startsWith("✅") ? "b-ok" : b.startsWith("⚠️") ? "b-warn" : "b-src"}">${b}</span>`).join("");
+      const cLink = c.c ? `<a class="c-link" href="https://bj.zu.ke.com/zufang/${c.c}/" target="_blank" rel="noopener">小区全部在租 ↗</a>` : "";
+      tierHtml += `<div class="community">
+        <div class="c-head"><span class="c-name">${c.name}</span>${badges}${cLink}
+          ${c.note ? `<span class="c-note">${c.note}</span>` : ""}</div>
+        <table>${rows}</table>
+      </div>`;
+    }
+    if (tierHtml) {
+      html += `<div class="tier"><div class="tier-h">${tier.tier}<small>${tier.desc}</small></div>${tierHtml}</div>`;
+    }
+  }
+  app.innerHTML = html || '<div class="empty">当前筛选下没有房源。</div>';
+  document.getElementById("count").textContent = `共 ${shown} 套`;
+}
+
+document.querySelectorAll("[data-f]").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("[data-f]").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); fType = b.dataset.f; render();
+}));
+document.getElementById("quietBtn").addEventListener("click", e => {
+  fQuiet = !fQuiet; e.target.classList.toggle("on", fQuiet); render();
+});
+document.getElementById("sortBtn").addEventListener("click", e => {
+  fSort = !fSort; e.target.classList.toggle("on", fSort); render();
+});
+render();
+</script>
+</body>
+</html>

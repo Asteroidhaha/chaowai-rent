@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>朝外附近两居租房筛选</title>
+  <style>
+    :root { --ink:#16202a; --muted:#61707d; --paper:#f6f7f8; --line:#dfe5e8; --accent:#b5482d; --good:#19785f; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+    main { width:min(1120px,calc(100% - 32px)); margin:0 auto; padding:52px 0 72px; }
+    header { display:grid; grid-template-columns:1.2fr .8fr; gap:30px; align-items:end; border-bottom:1px solid var(--line); padding-bottom:28px; }
+    .eyebrow { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { font-family:Georgia,"Songti SC",serif; font-size:clamp(30px,5vw,52px); line-height:1.08; margin:10px 0 14px; letter-spacing:-.035em; }
+    .lead { color:var(--muted); max-width:650px; margin:0; }
+    .stamp { justify-self:end; border-left:3px solid var(--accent); padding:6px 0 6px 15px; color:var(--muted); font-size:13px; }
+    .stamp strong { display:block; color:var(--ink); font-size:16px; }
+    .notice { margin:26px 0; padding:16px 18px; border:1px solid #f0d7cd; background:#fff8f5; border-radius:10px; }
+    .notice b { color:#8a3521; }
+    section { margin-top:38px; }
+    h2 { font-size:22px; margin:0 0 12px; letter-spacing:-.02em; }
+    .section-note { color:var(--muted); margin:0 0 17px; }
+    .filters { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 18px; }
+    button { appearance:none; border:1px solid var(--line); background:#fff; border-radius:99px; padding:7px 12px; color:var(--ink); cursor:pointer; }
+    button.active, button:hover { border-color:var(--accent); color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    article { background:#fff; border:1px solid var(--line); border-radius:12px; padding:19px; display:flex; flex-direction:column; min-height:224px; }
+    article:hover { border-color:#bdc9cf; box-shadow:0 7px 22px rgba(22,32,42,.06); }
+    .rank { color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.1em; }
+    h3 { margin:7px 0 3px; font-size:20px; letter-spacing:-.02em; }
+    .meta { color:var(--muted); font-size:14px; }
+    .price { margin:16px 0 2px; font:700 26px/1 Georgia,"Songti SC",serif; }
+    .price small { color:var(--muted); font:14px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif; font-weight:400; }
+    .tags { display:flex; flex-wrap:wrap; gap:6px; margin:13px 0 16px; }
+    .tag { background:#edf5f2; color:var(--good); border-radius:99px; padding:3px 8px; font-size:12px; }
+    .tag.gray { background:#f0f2f3; color:#53616c; }
+    a { color:var(--accent); font-weight:650; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .source { margin-top:auto; }
+    .excluded { color:var(--muted); border-left:3px solid #9aa7af; padding-left:14px; }
+    .checklist { background:#16202a; color:#f4f6f7; padding:24px; border-radius:12px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 28px; }
+    .checklist h2 { grid-column:1/-1; }
+    .checklist p { margin:0; color:#cbd3d8; }
+    .checklist p::before { content:"□"; color:#e7a48e; margin-right:8px; }
+    footer { color:var(--muted); font-size:12px; border-top:1px solid var(--line); margin-top:42px; padding-top:16px; }
+    @media (max-width:680px) { main { width:min(100% - 24px,1120px); padding-top:28px; } header,.grid,.checklist { grid-template-columns:1fr; } .stamp { justify-self:start; } article { min-height:auto; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <div class="eyebrow">Beijing rental shortlist</div>
+        <h1>朝外附近<br>精装两居筛选</h1>
+        <p class="lead"><a href="./index.html">← 完整清单</a></p>
+        <p class="lead">范围：东二环至东三环、工体至东大桥；目标：精装整租两居、约 1 万元/月，优先房东直租。</p>
+      </div>
+      <div class="stamp"><strong>首轮检索 · 2026-08-15</strong>贝壳挂牌为主，小红书直租线索仅作补充。</div>
+    </header>
+
+    <div class="notice"><b>先确认目的地：</b>地图将“朝外杨家胡同一带”定位为 <b>朝外北街目标点</b>。各房源须按实际楼栋与目标点复核步行路线。</div>
+
+    <section>
+      <h2>优先联系 · 朝阳门外核心区</h2>
+      <p class="section-note">以下均为贝壳当前“整租两居 + 精装 + 8,000–12,000 元”筛选结果。它们靠近目标片区，但页面不提供精确到楼栋的步行时长，因此仍需最后核验。</p>
+      <div class="filters" aria-label="房源筛选"><button class="active" data-filter="all">全部 7 套</button><button data-filter="8000">9,000 元以下</button><button data-filter="9000">9,000–10,000 元</button></div>
+      <div class="grid" id="list">
+        <article data-price="8600"><div class="rank">01 · 朝阳门外</div><h3>朝阳门南大街</h3><div class="meta">2室1厅 · 东 · 72.56㎡</div><div class="price">¥8,600 <small>/ 月</small></div><div class="tags"><span class="tag">精装</span><span class="tag">自营</span><span class="tag gray">今天维护</span></div><div class="source"><a href="https://bj.zu.ke.com/zufang/BJ1935602039128064000.html" target="_blank" rel="noopener noreferrer">查看贝壳挂牌 →</a></div></article>
+        <article data-price="8800"><div class="rank">02 · 朝阳门外</div><h3>朝阳门南大街</h3><div class="meta">2室1厅 · 西北 · 76.60㎡</div><div class="price">¥8,800 <small>/ 月</small></div><div class="tags"><span class="tag">精装</span><span class="tag">自营</span><span class="tag gray">今天维护</span></div><div class="source"><a href="https://bj.zu.ke.com/zufang/BJ2196584369429151744.html" target="_blank" rel="noopener noreferrer">查看贝壳挂牌 →</a></div></article>
+        <article data-price="8500"><div class="rank">03 · 朝阳门外</div><h3>雅宝里社区</h3><div class="meta">2室1厅 · 南北 · 57.45㎡</div><div class="price">¥8,500 <small>/ 月</small></div><div class="tags"><span class="tag">精装</span><span class="tag">自营</span><span class="tag gray">今天维护</span></div><div class="source"><a href="https://bj.zu.ke.com/zufang/BJ2193390978851667968.html" target="_blank" rel="noopener noreferrer">查看贝壳挂牌 →</a></div></article>
+        <article data-price="8500"><div class="rank">04 · 朝阳门外</div><h3>新金山公寓</h3><div class="meta">2室1厅 · 西 · 59.64㎡</div><div class="price">¥8,500 <small>/ 月</small></div><div class="tags"><span class="tag">精装</span><span class="tag gray">链家 · 4天前维护</span></div><div class="source"><a href="https://bj.zu.ke.com/zufang/BJ2146456991063605248.html" target="_blank" rel="noopener noreferrer">查看贝壳挂牌 →</a></div></article>
+        <article data-price="8300"><div class="rank">05 · 朝阳门外</div><h3>天福园</h3><div class="meta">2室1厅 · 南北 · 56.67㎡</div><div class="price">¥8,300 <small>/ 月</small></div><div class="tags"><span class="tag">精装</span><span class="tag gray">链家 · 2天前维护</span></div><div class="source"><a href="https://bj.zu.ke.com/zufang/BJ2175481443604496384.html" target="_blank" rel="noopener noreferrer">查看贝壳挂牌 →</a></div></article>
+        <article data-price="8000"><div class="rank">06 · 朝阳门外</div><h3>三丰里小区</h3><div class="meta">2室1厅 · 南 · 50.00㎡</div><div class="price">¥8,000 <small>/ 月</small></div><div class="tags"><span class="tag">精装</span><span class="tag gray">链家 · 4天前维护</span></div><div class="source"><a href="https://bj.zu.ke.com/zufang/BJ2164381869913669632.html" target="_blank" rel="noopener noreferrer">查看贝壳挂牌 →</a></div></article>
+        <article data-price="9500"><div class="rank">07 · 朝阳门外</div><h3>吉祥里西区</h3><div class="meta">2室1厅 · 西南 · 70.82㎡</div><div class="price">¥9,500 <small>/ 月</small></div><div class="tags"><span class="tag">精装</span><span class="tag gray">链家 · 1天前维护</span></div><div class="source"><a href="https://bj.zu.ke.com/zufang/BJ2198743537665703936.html" target="_blank" rel="noopener noreferrer">查看贝壳挂牌 →</a></div></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>距离放宽后的备选</h2>
+      <p class="excluded">东大桥路到目标点的步行实测约 1.4 km、22 分钟，超过目标。因此以下不列入主推，但如可接受通勤放宽，可继续查看：<a href="https://bj.zu.ke.com/zufang/BJ2198466038880796672.html" target="_blank" rel="noopener noreferrer">工体南路 2室1厅 ¥8,500</a>、<a href="https://bj.zu.ke.com/zufang/BJ2198732523767332864.html" target="_blank" rel="noopener noreferrer">工体东路 2室1厅 ¥8,500</a>。两条均带“业主自荐”标识，但仍非已验证的无中介直租。</p>
+    </section>
+
+    <section class="checklist">
+      <h2>联系前核验清单</h2>
+      <p>索取精确楼栋、单元和房号，用导航复核到实际目标点 ≤15 分钟。</p>
+      <p>确认签约人是产权人本人，核对房本、身份证及授权关系。</p>
+      <p>问清中介费、服务费、押付方式、起租日和可看房时间。</p>
+      <p>现场检查精装质量、甲醛气味、采光、噪音和供暖。</p>
+      <p>不在看房、验明身份和签约前支付任何定金或订金。</p>
+      <p>小红书“房东直租”先核验位置、价格和身份，勿仅凭标题判断。</p>
+    </section>
+
+    <footer>数据为首轮公开挂牌快照，出租状态与价格可能随时变化。此页不收集任何个人信息，也不含第三方追踪代码。</footer>
+  </main>
+  <script>
+    const buttons = document.querySelectorAll('[data-filter]');
+    const cards = document.querySelectorAll('#list article');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      buttons.forEach(item => item.classList.remove('active'));
+      button.classList.add('active');
+      const type = button.dataset.filter;
+      cards.forEach(card => {
+        const price = Number(card.dataset.price);
+        const visible = type === 'all' || (type === '8000' && price < 9000) || (type === '9000' && price >= 9000 && price < 10000);
+        card.hidden = !visible;
+      });
+    }));
+  </script>
+</body>
+</html>
